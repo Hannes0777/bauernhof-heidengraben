@@ -117,7 +117,7 @@
       if (data.oeffnungszeiten) el.textContent = data.oeffnungszeiten;
     });
     document.querySelectorAll('[data-kontakt="map"]').forEach(el => {
-      if (data.map_embed_url) el.src = data.map_embed_url;
+      if (data.map_embed_url) el.dataset.src = data.map_embed_url; // Karte lädt erst nach Klick (main.js)
     });
   }
 

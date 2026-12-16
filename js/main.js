@@ -38,6 +38,21 @@
     });
   }
 
+  // ── Google Maps erst nach Klick laden (Datenschutz) ─────────
+  const mapBox = document.getElementById('map-consent');
+  const mapBtn = document.getElementById('map-load');
+  if (mapBox && mapBtn) {
+    mapBtn.addEventListener('click', () => {
+      const f = document.createElement('iframe');
+      f.className = 'map-frame';
+      f.src = mapBox.dataset.src;
+      f.title = 'Karte: Bauernhof am Heidengraben, Strohweiler Steig 1, Grabenstetten';
+      f.referrerPolicy = 'no-referrer-when-downgrade';
+      f.setAttribute('allowfullscreen', '');
+      mapBox.replaceWith(f);
+    });
+  }
+
   // ── Aktuelle Seite in der Nav markieren ──────────────────
   const here = location.pathname.split('/').pop() || 'index.html';
   document.querySelectorAll('nav a[href]').forEach(a => {

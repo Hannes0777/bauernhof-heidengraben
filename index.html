@@ -15,7 +15,9 @@
 <meta property="og:url" content="https://bauernhof-am-heidengraben.de/">
 <meta property="og:image" content="https://bauernhof-am-heidengraben.de/assets/images/hofladen-regal.webp">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/images/favicon-48.png">
 <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+<link rel="apple-touch-icon" href="assets/images/favicon-180.png">
 <link rel="preload" href="assets/fonts/raleway-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/lora-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/fonts.css">
@@ -273,7 +275,12 @@
       </div>
 
       <!-- TODO: Kartenposition prüfen. Die Markierung stimmte bisher nicht mit der Hofadresse überein; die Einbettung sucht jetzt per Adresse „Strohweiler Steig 1, 72582 Grabenstetten“ (gleiche URL in content/kontakt.json → map_embed_url). Auch die geo-Koordinaten im JSON-LD im <head> prüfen. -->
-      <iframe class="map-frame" data-kontakt="map" src="https://www.google.com/maps?q=Strohweiler%20Steig%201%2C%2072582%20Grabenstetten&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Karte: Bauernhof am Heidengraben, Strohweiler Steig 1, Grabenstetten"></iframe>
+      <!-- Google Maps wird erst nach Klick geladen (Zwei-Klick-Lösung, kein Cookie-Banner nötig). Es steht bewusst kein iframe im HTML. -->
+      <div class="map-consent" id="map-consent" data-kontakt="map" data-src="https://www.google.com/maps?q=Strohweiler%20Steig%201%2C%2072582%20Grabenstetten&amp;output=embed">
+        <p class="map-consent__title">Karte: Strohweiler Steig 1, 72582 Grabenstetten</p>
+        <p class="map-consent__text">Die Karte wird von Google Maps bereitgestellt. Erst wenn Sie sie laden, wird eine Verbindung zu Google hergestellt und Ihre IP-Adresse übertragen. Mehr dazu in der <a href="datenschutz.html#kartendienste">Datenschutzerklärung</a>.</p>
+        <button type="button" class="btn btn-primary" id="map-load">Karte laden</button>
+      </div>
     </div>
   </section>
 
