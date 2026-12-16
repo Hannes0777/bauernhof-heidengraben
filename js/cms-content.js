@@ -68,17 +68,32 @@
     setText('hero-lead', data.lead);
   }
 
-  // ── Produkte ──────────────────────────────────────────────
+  // ── Produkte (Kategorien) + Auswahl im Kontaktformular ─────
+  function produktKarte(p) {
+    return '<article class="produkt">' +
+      (p.bild
+        ? `<img class="produkt__bild" src="${escapeHtml(p.bild)}" width="520" height="260" alt="${escapeHtml(p.titel)}" loading="lazy">`
+        : '<div class="produkt__bild produkt__bild--leer" aria-hidden="true">Foto folgt</div>') +
+      '<div class="produkt__body">' +
+      (p.tag ? `<span class="tag">${escapeHtml(p.tag)}</span>` : '') +
+      `<h4>${escapeHtml(p.titel)}</h4><p>${escapeHtml(p.text)}</p>` +
+      (p.anfrage ? `<button type="button" class="anfrage-btn" data-anfrage="${escapeHtml(p.titel)}">Anfragen</button>` : '') +
+      '</div></article>';
+  }
+
   async function renderProdukte() {
-    const grid = document.getElementById('produkte-grid');
-    if (!grid) return;
+    const wrap = document.getElementById('produkte-liste');
+    if (!wrap) return;
     const data = await fetchJSON('content/produkte.json');
-    if (!data || !Array.isArray(data.produkte) || !data.produkte.length) return;
-    grid.innerHTML = data.produkte.map(p => `
-      <div class="produkt">
-        ${p.bild ? `<img class="produkt__bild" src="${escapeHtml(p.bild)}" width="520" height="390" alt="${escapeHtml(p.titel)}" loading="lazy">` : ''}
-        <div class="produkt__body"><h3>${escapeHtml(p.titel)}</h3><p>${escapeHtml(p.text)}</p></div>
-      </div>`).join('');
+    if (!data || !Array.isArray(data.kategorien) || !data.kategorien.length) return;
+    wrap.innerHTML = data.kategorien.map(k => `
+      <div class="kategorie"><div class="kategorie__kopf"><h3>${escapeHtml(k.titel)}</h3>${k.hinweis ? `<p>${escapeHtml(k.hinweis)}</p>` : ''}</div>
+      <div class="grid-produkte">${(k.produkte || []).map(produktKarte).join('')}</div></div>`).join('');
+    const liste = document.getElementById('anfrage-liste');
+    if (liste) {
+      liste.innerHTML = data.kategorien.flatMap(k => k.produkte || []).filter(p => p.anfrage)
+        .map(p => `<label class="chk"><input type="checkbox" data-produkt="${escapeHtml(p.titel)}"> ${escapeHtml(p.titel)}</label>`).join('');
+    }
   }
 
   // ── Kontakt/Steckbrief (mehrere Stellen auf der Seite) ──────

@@ -156,37 +156,11 @@
         <p class="lead">Alles kommt vom eigenen Hof: Die Hühner leben in Freilandhaltung und die Kühe in einem großen Laufstall. Die Tiere freuen sich über einen Besuch von Jung und Alt.</p>
       </div>
 
-      <div class="grid-produkte" id="produkte-grid">
-        <div class="produkt"><img class="produkt__bild" src="assets/images/produkte/eier.webp" width="520" height="390" alt="Freilandeier im Strohnest" loading="lazy"><div class="produkt__body"><h3>Freilandeier</h3><p>Von rund 3000 Hühnern aus Freilandhaltung, täglich frisch.</p></div></div>
-        <div class="produkt"><img class="produkt__bild" src="assets/images/produkte/milch.webp" width="520" height="390" alt="Frische Milch wird in ein Glas gegossen" loading="lazy"><div class="produkt__body"><h3>Frische Milch</h3><p>Zur Selbstbedienung am Kühltank im Stall, Milchflaschen gibt es im Laden.</p></div></div>
-        <div class="produkt"><img class="produkt__bild" src="assets/images/produkte/nudeln.webp" width="520" height="390" alt="Frische Bandnudeln auf einem Holzbrett" loading="lazy"><div class="produkt__body"><h3>Nudeln</h3><p>Unterschiedlichste Sorten, hergestellt mit unseren eigenen Eiern.</p></div></div>
-        <!-- TODO: Für „Von regionalen Partnern“ fehlt ein passendes Foto (Marmelade, Säfte, Eis). Bis dahin das Regalfoto aus dem Hofladen; bei Gelegenheit gegen ein Partnerprodukt-Foto tauschen. -->
-        <div class="produkt"><img class="produkt__bild" src="assets/images/hofladen-regal.webp" style="object-position:center 70%" width="520" height="390" alt="Regale im Hofladen mit Produkten von Hof und regionalen Partnern" loading="lazy"><div class="produkt__body"><h3>Von regionalen Partnern</h3><p>Marmelade, Säfte, Speiseöl und im Sommer Eis aus unserer Milch.</p></div></div>
-        <div class="produkt"><img class="produkt__bild" src="assets/images/produkte/rindfleisch.webp" width="520" height="390" alt="Rohes Rindersteak mit Rosmarin auf einem Holzbrett" loading="lazy"><div class="produkt__body"><h3>Fleischpakete &amp; Wurst</h3><p>10-kg-Rindfleischpakete auf Vorbestellung, Wurstdosen solange vorrätig.</p></div></div>
-        <div class="produkt"><img class="produkt__bild" src="assets/images/produkte/geschenkkorb.webp" width="520" height="390" alt="Geschenkkorb aus Weide mit Schleife" loading="lazy"><div class="produkt__body"><h3>Geschenkkörbe</h3><p>Zusammengestellt nach Ihrem Anlass und Budget.</p></div></div>
-      </div>
-
-      <div class="info-boxen">
-        <div class="info-box">
-          <h3>Von unseren regionalen Partnern (je nach Verfügbarkeit)</h3>
-          <ul>
-            <li>Handgemachte Marmelade aus regionalen Früchten</li>
-            <li>Apfelsaft und verschiedene Mischsäfte</li>
-            <li>Speiseöl</li>
-            <li>Honig</li>
-            <li>Neuestes Highlight im Sommer: Eis in verschiedenen Sorten, regional hergestellt aus unserer eigenen Milch</li>
-          </ul>
-        </div>
-        <div class="info-box">
-          <h3>Aus eigener Erzeugung, zeitlich und mengenmäßig begrenzt</h3>
-          <ul>
-            <li>Wurstdosen (Lyoner/Schinkenwurst, 400 g)</li>
-            <li>10-kg-Fleischpakete (nur mit Vorbestellung und nach vorheriger Ankündigung des Ausgabetermins)</li>
-            <li>Suppenhennen auf Nachfrage und je nach Verfügbarkeit</li>
-            <li>Eierlikör auf Nachfrage</li>
-            <li>Vespereier/bunte Eier zu Ostern</li>
-          </ul>
-        </div>
+      <div id="produkte-liste">
+        <div class="kategorie"><div class="kategorie__kopf"><h3>Immer im Hofladen</h3><p>Das Grundsortiment, jederzeit zur Selbstbedienung.</p></div><div class="grid-produkte"><article class="produkt"><img class="produkt__bild" src="assets/images/produkte/eier.webp" width="520" height="260" alt="Freilandeier" loading="lazy"><div class="produkt__body"><span class="tag">Immer im Laden</span><h4>Freilandeier</h4><p>Von rund 3000 Hühnern aus Freilandhaltung, täglich frisch.</p></div></article><article class="produkt"><img class="produkt__bild" src="assets/images/produkte/milch.webp" width="520" height="260" alt="Frische Milch" loading="lazy"><div class="produkt__body"><span class="tag">Immer im Laden</span><h4>Frische Milch</h4><p>Zur Selbstbedienung am Kühltank im Stall, Milchflaschen gibt es im Laden.</p></div></article><article class="produkt"><img class="produkt__bild" src="assets/images/produkte/nudeln.webp" width="520" height="260" alt="Nudeln" loading="lazy"><div class="produkt__body"><span class="tag">Immer im Laden</span><h4>Nudeln</h4><p>Unterschiedlichste Sorten, hergestellt mit unseren eigenen Eiern.</p></div></article></div></div>
+        <div class="kategorie"><div class="kategorie__kopf"><h3>Aus eigener Erzeugung, zeitlich und mengenmäßig begrenzt</h3><p>Solange der Vorrat reicht. Fragen Sie gerne vorab an.</p></div><div class="grid-produkte"><article class="produkt"><div class="produkt__bild produkt__bild--leer" aria-hidden="true">Foto folgt</div><div class="produkt__body"><span class="tag">Solange vorrätig</span><h4>Wurstdosen</h4><p>Lyoner und Schinkenwurst, 400 g.</p><button type="button" class="anfrage-btn" data-anfrage="Wurstdosen">Anfragen</button></div></article><article class="produkt"><img class="produkt__bild" src="assets/images/produkte/rindfleisch.webp" width="520" height="260" alt="10-kg-Rindfleischpakete" loading="lazy"><div class="produkt__body"><span class="tag">Auf Vorbestellung</span><h4>10-kg-Rindfleischpakete</h4><p>Nur mit Vorbestellung und nach vorheriger Ankündigung des Ausgabetermins.</p><button type="button" class="anfrage-btn" data-anfrage="10-kg-Rindfleischpakete">Anfragen</button></div></article><article class="produkt"><div class="produkt__bild produkt__bild--leer" aria-hidden="true">Foto folgt</div><div class="produkt__body"><span class="tag">Auf Nachfrage</span><h4>Suppenhennen</h4><p>Auf Nachfrage und je nach Verfügbarkeit.</p><button type="button" class="anfrage-btn" data-anfrage="Suppenhennen">Anfragen</button></div></article><article class="produkt"><img class="produkt__bild" src="assets/images/produkte/eierlikoer.webp" width="520" height="260" alt="Eierlikör" loading="lazy"><div class="produkt__body"><span class="tag">Auf Nachfrage</span><h4>Eierlikör</h4><p>Aus unseren eigenen Eiern.</p><button type="button" class="anfrage-btn" data-anfrage="Eierlikör">Anfragen</button></div></article><article class="produkt"><div class="produkt__bild produkt__bild--leer" aria-hidden="true">Foto folgt</div><div class="produkt__body"><span class="tag">Zu Ostern</span><h4>Vespereier / bunte Eier</h4><p>Zu Ostern.</p><button type="button" class="anfrage-btn" data-anfrage="Vespereier / bunte Eier">Anfragen</button></div></article></div></div>
+        <div class="kategorie"><div class="kategorie__kopf"><h3>Von unseren regionalen Partnern</h3><p>Je nach Verfügbarkeit.</p></div><div class="grid-produkte"><article class="produkt"><div class="produkt__bild produkt__bild--leer" aria-hidden="true">Foto folgt</div><div class="produkt__body"><span class="tag">Je nach Verfügbarkeit</span><h4>Marmelade</h4><p>Handgemacht aus regionalen Früchten.</p><button type="button" class="anfrage-btn" data-anfrage="Marmelade">Anfragen</button></div></article><article class="produkt"><div class="produkt__bild produkt__bild--leer" aria-hidden="true">Foto folgt</div><div class="produkt__body"><span class="tag">Je nach Verfügbarkeit</span><h4>Apfelsaft und Mischsäfte</h4><p>Apfelsaft und verschiedene Mischsäfte.</p><button type="button" class="anfrage-btn" data-anfrage="Apfelsaft und Mischsäfte">Anfragen</button></div></article><article class="produkt"><div class="produkt__bild produkt__bild--leer" aria-hidden="true">Foto folgt</div><div class="produkt__body"><span class="tag">Je nach Verfügbarkeit</span><h4>Speiseöl</h4><p>Von einem regionalen Partner.</p><button type="button" class="anfrage-btn" data-anfrage="Speiseöl">Anfragen</button></div></article><article class="produkt"><div class="produkt__bild produkt__bild--leer" aria-hidden="true">Foto folgt</div><div class="produkt__body"><span class="tag">Je nach Verfügbarkeit</span><h4>Honig</h4><p>Von einem regionalen Partner.</p><button type="button" class="anfrage-btn" data-anfrage="Honig">Anfragen</button></div></article><article class="produkt"><div class="produkt__bild produkt__bild--leer" aria-hidden="true">Foto folgt</div><div class="produkt__body"><span class="tag">Im Sommer</span><h4>Eis</h4><p>Neuestes Highlight im Sommer: verschiedene Sorten, regional hergestellt aus unserer eigenen Milch.</p><button type="button" class="anfrage-btn" data-anfrage="Eis">Anfragen</button></div></article></div></div>
+        <div class="kategorie"><div class="kategorie__kopf"><h3>Auf Bestellung</h3></div><div class="grid-produkte"><article class="produkt"><img class="produkt__bild" src="assets/images/produkte/geschenkkorb.webp" width="520" height="260" alt="Geschenkkörbe" loading="lazy"><div class="produkt__body"><span class="tag">Auf Anfrage</span><h4>Geschenkkörbe</h4><p>Zusammengestellt nach Ihrem Anlass und Budget.</p><button type="button" class="anfrage-btn" data-anfrage="Geschenkkörbe">Anfragen</button></div></article></div></div>
       </div>
 
       <p class="bildnachweis">Produktfotos sind Symbolbilder (Pexels). Eierlikör-Foto: Anastasiya Lvova, CC BY-SA 4.0, Wikimedia Commons.</p>
@@ -278,6 +252,11 @@
               <label for="telefon">Telefon (optional)</label>
               <input type="tel" id="telefon" name="telefon" autocomplete="tel">
             </div>
+
+            <fieldset class="anfrage-set">
+              <legend>Wozu möchten Sie etwas anfragen? (optional)</legend>
+              <div id="anfrage-liste" class="anfrage-liste"><label class="chk"><input type="checkbox" data-produkt="Wurstdosen"> Wurstdosen</label><label class="chk"><input type="checkbox" data-produkt="10-kg-Rindfleischpakete"> 10-kg-Rindfleischpakete</label><label class="chk"><input type="checkbox" data-produkt="Suppenhennen"> Suppenhennen</label><label class="chk"><input type="checkbox" data-produkt="Eierlikör"> Eierlikör</label><label class="chk"><input type="checkbox" data-produkt="Vespereier / bunte Eier"> Vespereier / bunte Eier</label><label class="chk"><input type="checkbox" data-produkt="Marmelade"> Marmelade</label><label class="chk"><input type="checkbox" data-produkt="Apfelsaft und Mischsäfte"> Apfelsaft und Mischsäfte</label><label class="chk"><input type="checkbox" data-produkt="Speiseöl"> Speiseöl</label><label class="chk"><input type="checkbox" data-produkt="Honig"> Honig</label><label class="chk"><input type="checkbox" data-produkt="Eis"> Eis</label><label class="chk"><input type="checkbox" data-produkt="Geschenkkörbe"> Geschenkkörbe</label></div>
+            </fieldset>
 
             <div>
               <label for="nachricht">Nachricht *</label>

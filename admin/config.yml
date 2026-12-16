@@ -80,22 +80,43 @@ collections:
         label: "Produkte verwalten"
         file: content/produkte.json
         fields:
-          - name: produkte
-            label: "Produkte"
-            label_singular: "Produkt"
+          - name: kategorien
+            label: "Kategorien"
+            label_singular: "Kategorie"
             widget: list
             summary: "{{titel}}"
             fields:
               - name: titel
-                label: "Produktname"
+                label: "Name der Kategorie"
                 widget: string
-              - name: text
-                label: "Kurzbeschreibung"
+              - name: hinweis
+                label: "Hinweis unter dem Titel (optional)"
                 widget: string
-              - name: bild
-                label: "Bild (optional)"
-                widget: image
                 required: false
+              - name: produkte
+                label: "Produkte"
+                label_singular: "Produkt"
+                widget: list
+                summary: "{{titel}}"
+                fields:
+                  - name: titel
+                    label: "Produktname"
+                    widget: string
+                  - name: text
+                    label: "Kurzbeschreibung"
+                    widget: string
+                  - name: tag
+                    label: "Kennzeichnung (z.B. Immer im Laden, Auf Vorbestellung)"
+                    widget: string
+                    required: false
+                  - name: anfrage
+                    label: "Im Kontaktformular zur Anfrage anbieten"
+                    widget: boolean
+                    default: true
+                  - name: bild
+                    label: "Bild (optional, sonst erscheint „Foto folgt“)"
+                    widget: image
+                    required: false
 
   # ----------------------------------------------------------
   #  SEITENEINSTELLUNGEN

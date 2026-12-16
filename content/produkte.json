@@ -1,10 +1,42 @@
 {
-  "produkte": [
-    { "titel": "Freilandeier", "text": "Von rund 3000 Hühnern aus Freilandhaltung, täglich frisch.", "bild": "assets/images/produkte/eier.webp" },
-    { "titel": "Frische Milch", "text": "Zur Selbstbedienung am Kühltank im Stall, Milchflaschen gibt es im Laden.", "bild": "assets/images/produkte/milch.webp" },
-    { "titel": "Nudeln", "text": "Unterschiedlichste Sorten, hergestellt mit unseren eigenen Eiern.", "bild": "assets/images/produkte/nudeln.webp" },
-    { "titel": "Von regionalen Partnern", "text": "Marmelade, Säfte, Speiseöl und im Sommer Eis aus unserer Milch.", "bild": "assets/images/hofladen-regal.webp" },
-    { "titel": "Fleischpakete & Wurst", "text": "10-kg-Rindfleischpakete auf Vorbestellung, Wurstdosen solange vorrätig.", "bild": "assets/images/produkte/rindfleisch.webp" },
-    { "titel": "Geschenkkörbe", "text": "Zusammengestellt nach Ihrem Anlass und Budget.", "bild": "assets/images/produkte/geschenkkorb.webp" }
+  "kategorien": [
+    {
+      "titel": "Immer im Hofladen",
+      "hinweis": "Das Grundsortiment, jederzeit zur Selbstbedienung.",
+      "produkte": [
+        { "titel": "Freilandeier", "text": "Von rund 3000 Hühnern aus Freilandhaltung, täglich frisch.", "bild": "assets/images/produkte/eier.webp", "tag": "Immer im Laden", "anfrage": false },
+        { "titel": "Frische Milch", "text": "Zur Selbstbedienung am Kühltank im Stall, Milchflaschen gibt es im Laden.", "bild": "assets/images/produkte/milch.webp", "tag": "Immer im Laden", "anfrage": false },
+        { "titel": "Nudeln", "text": "Unterschiedlichste Sorten, hergestellt mit unseren eigenen Eiern.", "bild": "assets/images/produkte/nudeln.webp", "tag": "Immer im Laden", "anfrage": false }
+      ]
+    },
+    {
+      "titel": "Aus eigener Erzeugung, zeitlich und mengenmäßig begrenzt",
+      "hinweis": "Solange der Vorrat reicht. Fragen Sie gerne vorab an.",
+      "produkte": [
+        { "titel": "Wurstdosen", "text": "Lyoner und Schinkenwurst, 400 g.", "bild": "", "tag": "Solange vorrätig", "anfrage": true },
+        { "titel": "10-kg-Rindfleischpakete", "text": "Nur mit Vorbestellung und nach vorheriger Ankündigung des Ausgabetermins.", "bild": "assets/images/produkte/rindfleisch.webp", "tag": "Auf Vorbestellung", "anfrage": true },
+        { "titel": "Suppenhennen", "text": "Auf Nachfrage und je nach Verfügbarkeit.", "bild": "", "tag": "Auf Nachfrage", "anfrage": true },
+        { "titel": "Eierlikör", "text": "Aus unseren eigenen Eiern.", "bild": "assets/images/produkte/eierlikoer.webp", "tag": "Auf Nachfrage", "anfrage": true },
+        { "titel": "Vespereier / bunte Eier", "text": "Zu Ostern.", "bild": "", "tag": "Zu Ostern", "anfrage": true }
+      ]
+    },
+    {
+      "titel": "Von unseren regionalen Partnern",
+      "hinweis": "Je nach Verfügbarkeit.",
+      "produkte": [
+        { "titel": "Marmelade", "text": "Handgemacht aus regionalen Früchten.", "bild": "", "tag": "Je nach Verfügbarkeit", "anfrage": true },
+        { "titel": "Apfelsaft und Mischsäfte", "text": "Apfelsaft und verschiedene Mischsäfte.", "bild": "", "tag": "Je nach Verfügbarkeit", "anfrage": true },
+        { "titel": "Speiseöl", "text": "Von einem regionalen Partner.", "bild": "", "tag": "Je nach Verfügbarkeit", "anfrage": true },
+        { "titel": "Honig", "text": "Von einem regionalen Partner.", "bild": "", "tag": "Je nach Verfügbarkeit", "anfrage": true },
+        { "titel": "Eis", "text": "Neuestes Highlight im Sommer: verschiedene Sorten, regional hergestellt aus unserer eigenen Milch.", "bild": "", "tag": "Im Sommer", "anfrage": true }
+      ]
+    },
+    {
+      "titel": "Auf Bestellung",
+      "hinweis": "",
+      "produkte": [
+        { "titel": "Geschenkkörbe", "text": "Zusammengestellt nach Ihrem Anlass und Budget.", "bild": "assets/images/produkte/geschenkkorb.webp", "tag": "Auf Anfrage", "anfrage": true }
+      ]
+    }
   ]
 }
