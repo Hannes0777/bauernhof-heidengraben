@@ -105,8 +105,15 @@ collections:
                   - name: text
                     label: "Kurzbeschreibung"
                     widget: string
+                  - name: status
+                    label: "Verfügbarkeit"
+                    widget: select
+                    options:
+                      - { label: "Immer vorrätig", value: "immer" }
+                      - { label: "Begrenzt / nicht immer vorrätig", value: "begrenzt" }
+                    default: "begrenzt"
                   - name: tag
-                    label: "Kennzeichnung (z.B. Immer im Laden, Auf Vorbestellung)"
+                    label: "Kennzeichnung auf der Karte (z.B. Immer vorrätig, Nur auf Vorbestellung)"
                     widget: string
                     required: false
                   - name: anfrage

@@ -75,7 +75,7 @@
         ? `<img class="produkt__bild" src="${escapeHtml(p.bild)}" width="520" height="260" alt="${escapeHtml(p.titel)}" loading="lazy">`
         : '<div class="produkt__bild produkt__bild--leer" aria-hidden="true">Foto folgt</div>') +
       '<div class="produkt__body">' +
-      (p.tag ? `<span class="tag">${escapeHtml(p.tag)}</span>` : '') +
+      (p.tag ? `<span class="tag tag--${p.status === 'immer' ? 'immer' : 'begrenzt'}">${escapeHtml(p.tag)}</span>` : '') +
       `<h4>${escapeHtml(p.titel)}</h4><p>${escapeHtml(p.text)}</p>` +
       (p.anfrage ? `<button type="button" class="anfrage-btn" data-anfrage="${escapeHtml(p.titel)}">Anfragen</button>` : '') +
       '</div></article>';
