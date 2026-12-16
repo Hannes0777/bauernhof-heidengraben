@@ -1,10 +1,10 @@
 {
   "produkte": [
-    { "titel": "Frische Milch", "text": "Täglich aus dem Kühltank direkt ins Regal.", "bild": "assets/images/produkte/milch.webp" },
-    { "titel": "Freilandeier", "text": "Von Hühnern, die auf der Weide am Wallgraben laufen.", "bild": "assets/images/produkte/eier.webp" },
-    { "titel": "Eierlikör", "text": "Nach Hausrezept, in kleinen Chargen.", "bild": "assets/images/produkte/eierlikoer.webp" },
-    { "titel": "Nudeln aus Freilandeiern", "text": "Hausgemacht, mit den eigenen Eiern.", "bild": "assets/images/produkte/nudeln.webp" },
-    { "titel": "Rindfleischpakete", "text": "Vom eigenen Rind, portioniert.", "bild": "assets/images/produkte/rindfleisch.webp" },
-    { "titel": "Geschenkkörbe", "text": "Zusammengestellt aus dem, was gerade frisch ist.", "bild": "assets/images/produkte/geschenkkorb.webp" }
+    { "titel": "Freilandeier", "text": "Von rund 3000 Hühnern aus Freilandhaltung, täglich frisch.", "bild": "assets/images/produkte/eier.webp" },
+    { "titel": "Frische Milch", "text": "Zur Selbstbedienung am Kühltank im Stall, Milchflaschen gibt es im Laden.", "bild": "assets/images/produkte/milch.webp" },
+    { "titel": "Nudeln", "text": "Unterschiedlichste Sorten, hergestellt mit unseren eigenen Eiern.", "bild": "assets/images/produkte/nudeln.webp" },
+    { "titel": "Von regionalen Partnern", "text": "Marmelade, Säfte, Speiseöl und im Sommer Eis aus unserer Milch.", "bild": "assets/images/hofladen-regal.webp" },
+    { "titel": "Fleischpakete & Wurst", "text": "10-kg-Rindfleischpakete auf Vorbestellung, Wurstdosen solange vorrätig.", "bild": "assets/images/produkte/rindfleisch.webp" },
+    { "titel": "Geschenkkörbe", "text": "Zusammengestellt nach Ihrem Anlass und Budget.", "bild": "assets/images/produkte/geschenkkorb.webp" }
   ]
 }

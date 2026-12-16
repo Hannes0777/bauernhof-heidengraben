@@ -1,0 +1,16 @@
+/* Selbst gehostete Schriften (DSGVO: keine Verbindung zu Google-Servern).
+   Lora (Überschriften) und Raleway (Fließtext) – Latin-Subset, inkl. ä ö ü ß. */
+@font-face{
+  font-family:"Lora";
+  font-style:normal;
+  font-weight:600;
+  font-display:swap;
+  src:url("../assets/fonts/lora-600.woff2") format("woff2");
+}
+@font-face{
+  font-family:"Raleway";
+  font-style:normal;
+  font-weight:400 600;
+  font-display:swap;
+  src:url("../assets/fonts/raleway-var.woff2") format("woff2");
+}

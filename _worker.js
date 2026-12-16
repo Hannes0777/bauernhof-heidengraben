@@ -6,7 +6,12 @@
 
 const COOKIE_NAME = "hofladen_session";
 const MAX_AGE_SECONDS = 30 * 24 * 60 * 60;
-const ALLOWLIST = [/^\/login$/, /^\/api\/login$/, /^\/admin(\/|$)/];
+const ALLOWLIST = [
+  /^\/login$/, /^\/api\/login$/, /^\/admin(\/|$)/,
+  // Logo und Schriften, die die Login-Seite selbst braucht
+  /^\/assets\/images\/Logo_Bauernhof_am_Heidengraben\.png$/,
+  /^\/assets\/fonts\/(lora-600|raleway-var)\.woff2$/,
+];
 const encoder = new TextEncoder();
 
 function toBase64Url(bytes) {
@@ -54,15 +59,21 @@ function loginPage(next, error) {
   const html = `<!DOCTYPE html><html lang="de"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex"><title>Zugang | Bauernhof am Heidengraben</title>
 <style>
-body{margin:0;min-height:100vh;display:grid;place-items:center;background:#2a2a25;color:#e9e2cf;font-family:Georgia,serif;padding:1.6rem}
-form{width:100%;max-width:22rem;border:1px solid rgba(233,226,207,.16);background:#3a3a34;padding:2rem 1.8rem}
-.l{font-family:"Courier New",monospace;letter-spacing:.1em;text-transform:uppercase;font-size:.78rem;color:#9aa67a}
-h1{font-size:1.5rem;margin:.4rem 0 1.2rem}
-input{width:100%;box-sizing:border-box;padding:.8rem;margin:0 0 1rem;background:#2a2a25;border:1px solid rgba(233,226,207,.3);color:#e9e2cf;font-size:1rem}
-button{width:100%;padding:.85rem;background:#8a5a3a;color:#f6eedb;border:0;font-size:1rem;cursor:pointer;font-family:inherit}
-.e{color:#e0a07a;font-family:sans-serif;font-size:.9rem;margin:0 0 1rem}
+@font-face{font-family:"Lora";font-weight:600;font-display:swap;src:url(/assets/fonts/lora-600.woff2) format("woff2")}
+@font-face{font-family:"Raleway";font-weight:400 600;font-display:swap;src:url(/assets/fonts/raleway-var.woff2) format("woff2")}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#F7F4EF;color:#3F362C;font-family:"Raleway","Segoe UI",Arial,sans-serif;font-size:17px;line-height:1.65;padding:1.6rem}
+form{width:100%;max-width:23rem;background:#fff;border:1px solid #E6DED1;border-radius:14px;box-shadow:0 20px 50px rgba(107,91,74,.18);padding:2rem 1.8rem;text-align:center}
+.logo{height:96px;width:auto;margin:0 auto 1rem;display:block}
+.l{font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#7A6345}
+h1{font-family:"Lora",Georgia,serif;font-weight:600;font-size:1.5rem;line-height:1.25;color:#2E261E;margin:.4rem 0 1.4rem}
+input{width:100%;padding:.75rem .9rem;margin:0 0 1rem;background:#FDFCFA;border:1px solid #D8CDBB;border-radius:6px;color:#2E261E;font:inherit}
+input:focus{outline:2px solid #6B5B4A;outline-offset:1px}
+button{width:100%;padding:.85rem;background:#6B5B4A;color:#fff;border:0;border-radius:6px;font:inherit;font-weight:600;font-size:15px;cursor:pointer}
+button:hover{background:#584A3B}
+.e{color:#8B2E2E;font-weight:600;font-size:.95rem;margin:0 0 1rem}
 </style></head><body>
-<form method="post" action="/api/login"><span class="l">Vorab-Ansicht</span><h1>Bauernhof am Heidengraben</h1>
+<form method="post" action="/api/login"><img class="logo" src="/assets/images/Logo_Bauernhof_am_Heidengraben.png" width="98" height="96" alt="Logo Bauernhof am Heidengraben"><span class="l">Vorab-Ansicht</span><h1>Bauernhof am Heidengraben</h1>
 ${error ? '<p class="e">Passwort stimmt nicht.</p>' : ""}
 <input type="hidden" name="next" value="${esc(next)}">
 <input type="password" name="password" placeholder="Passwort" autocomplete="current-password" required autofocus>

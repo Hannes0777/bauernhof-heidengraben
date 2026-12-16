@@ -29,16 +29,9 @@
     ease: 'power2.out',
   });
 
-  // ── Dezenter Parallax auf der Hügellandschaft im Header ──
-  gsap.to('.hof-landschaft svg', {
-    yPercent: 14,
-    ease: 'none',
-    scrollTrigger: { trigger: 'header', start: 'top top', end: 'bottom top', scrub: true },
-  });
-
   // ── Sections beim Reinscrollen sanft einblenden ──────────
-  document.querySelectorAll('main > section, main > .ringwall').forEach((el) => {
-    if (el.closest('.hero')) return;
+  document.querySelectorAll('main > section').forEach((el) => {
+    if (el.classList.contains('hero')) return;
     gsap.from(el, {
       opacity: 0,
       y: 36,
@@ -58,15 +51,4 @@
     scrollTrigger: { trigger: '.grid-produkte', start: 'top 85%' },
   });
 
-  // ── Ringwall-Trennlinien zeichnen sich beim Scrollen ─────
-  document.querySelectorAll('.ringwall svg path').forEach((path) => {
-    const len = path.getTotalLength();
-    gsap.set(path, { strokeDasharray: len, strokeDashoffset: len });
-    gsap.to(path, {
-      strokeDashoffset: 0,
-      duration: 1.2,
-      ease: 'power1.inOut',
-      scrollTrigger: { trigger: path, start: 'top 90%' },
-    });
-  });
 })();
