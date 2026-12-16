@@ -11,6 +11,8 @@ const ALLOWLIST = [
   // Logo und Schriften, die die Login-Seite selbst braucht
   /^\/assets\/images\/Logo_Bauernhof_am_Heidengraben\.png$/,
   /^\/assets\/fonts\/(lora-600|raleway-var)\.woff2$/,
+  // Favicons (Tab-Icon)
+  /^\/favicon\.ico$/, /^\/assets\/images\/favicon-(48|180)\.png$/,
 ];
 const encoder = new TextEncoder();
 
